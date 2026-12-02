@@ -1,5 +1,86 @@
 [
   {
+    "id": "v7M_NhWD9wc",
+    "title": "ax1le anubis b site smoke from stairs in cs2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "anubis",
+    "published": "2026-12-02"
+  },
+  {
+    "id": "zqclcFlsmXc",
+    "title": "\ud83d\udd25jcobbb (43-23) 1.62 Rating | avg 3.4K ELO | Cache POV | Nov 30, 2026",
+    "channel": "lim",
+    "player": "jcobbb",
+    "team": null,
+    "map": null,
+    "published": "2026-12-01"
+  },
+  {
+    "id": "qR0xhjKWc1o",
+    "title": "m0NESY dust2 mid awp peek in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-01"
+  },
+  {
+    "id": "iOXF4JV9x94",
+    "title": "nafany dust 2 boost to retake b site in cs2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-01"
+  },
+  {
+    "id": "k0ezmGO8YJU",
+    "title": "jame mirage angle to hold underpass push in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-01"
+  },
+  {
+    "id": "uouMee5Kdms",
+    "title": "1win dust2 ct setup bait and switch for short",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-01"
+  },
+  {
+    "id": "s4aMohHM0jY",
+    "title": "mezii nuke flash for flameZ lobby peek in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "nuke",
+    "published": "2026-12-01"
+  },
+  {
+    "id": "OJMRS-Ir3Ow",
+    "title": "ZWEIH DUST 2 MOLOTOV FOR LONG A DOOR IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-01"
+  },
+  {
+    "id": "t0GPqKaQYjs",
+    "title": "TEAM LIQUID ANCIENT MID CT SETUP ON CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-01"
+  },
+  {
     "id": "SlQGadgfA20",
     "title": "\ud83d\udd25cobrazera (24-4) 2.64 Rating | avg 3.1K ELO | Nuke POV | Nov 29, 2026",
     "channel": "lim",
@@ -15,6 +96,15 @@
     "player": null,
     "team": null,
     "map": "inferno",
+    "published": "2026-11-30"
+  },
+  {
+    "id": "fayp-piJUhw",
+    "title": "cs2 dust 2 flashes for mid peek on pistol round",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
     "published": "2026-11-30"
   },
   {
@@ -63288,42 +63378,6 @@
     "published": "2025-06-10"
   },
   {
-    "id": "9Qw2W4-zk60",
-    "title": "donk (30-14) w/hally (Anubis) | FACEIT NA 3000 Elo | June 9, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-10"
-  },
-  {
-    "id": "d1duXITZc0U",
-    "title": "donk (26-12) w/hally (Ancient) | FACEIT NA 3100 Elo | June 9, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-10"
-  },
-  {
-    "id": "iQPhgUeqVwo",
-    "title": "donk (24-9) w/magixx/hally (Anubis) | FACEIT NA 3200 Elo | June 9, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-10"
-  },
-  {
-    "id": "x1vii65LMdc",
-    "title": "donk (25-6) w/magixx/suns1de (Dust2) | FACEIT EU 3700 Elo | June 7, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-10"
-  },
-  {
     "id": "rZ_TLGza2M0",
     "title": "CS2 POV Demo Falcons m0NESY (21/10) vs OG (de_nuke) @ BLAST.tv Austin Major 2025 Stage 2",
     "channel": "pov_highlights",
@@ -63385,140 +63439,5 @@
     "team": null,
     "map": "dust2",
     "published": "2025-06-10"
-  },
-  {
-    "id": "KXw3kCBSwas",
-    "title": "Sonic\u2019s Retake Nades for Banana Control \u2013 Inferno CT Side",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-10"
-  },
-  {
-    "id": "_8LGcFZyUbo",
-    "title": "Vitality\u2019s Anubis A Site Strat is PERFECT \u2013 Learn the Full Execute",
-    "channel": "strategy",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-10"
-  },
-  {
-    "id": "7BZZLQBP9Gg",
-    "title": "How to Smoke Top Mini on Nuke \u2013 Easy CS2 Lineup",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-06-10"
-  },
-  {
-    "id": "WeMyvuTHsGs",
-    "title": "\ud83d\udd25s1mple w/neo/rain/EliGE/frozen vs Team Furia (Anubis) | FACEIT Ranked NA | Jun 8, 2025 | CS2 POV",
-    "channel": "lim",
-    "player": "s1mple",
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "S1BwlzJkbkY",
-    "title": "ZywOo (36-13) rating:2.24 (Nuke) | FACEIT EU 5-stack | Jun 8, 2025",
-    "channel": "lim",
-    "player": "zywoo",
-    "team": null,
-    "map": "nuke",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "12L2p308HD4",
-    "title": "SunPayus\u2019 Mid Nades Give Instant Control \u2013 Anubis T Side",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "lOVwV1alab8",
-    "title": "Anubis Pistol Smokes That Guarantee a Clean B Hit",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "iOvsUbbQWlU",
-    "title": "Boombl4\u2019s Top Connector Smoke on Mirage is Perfect",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "t2XKNHnvXi8",
-    "title": "The Easiest Ancient B Door Smoke in CS2",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "2qbQHfsVmuY",
-    "title": "adamb\u2019s Outside Smokes Give Instant Garage Control \u2013 Nuke CS2",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "De805adcRcY",
-    "title": "How Pros DOMINATE Mirage CT Pistol Rounds in CS2",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "w7HSvR8JCgA",
-    "title": "headtr1ck\u2019s Molotov Clears Dark Instantly \u2013 Inferno Pro Trick",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "iXTqCoVvamQ",
-    "title": "This Lurk Smoke Lets You Take Long A Solo \u2013 Dust 2 T Side",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "ayqn_cEvpbI",
-    "title": "Jambo\u2019s Defensive Flash Shuts Down B Site Pushes \u2013 Anubis",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-09"
-  },
-  {
-    "id": "spS94UaSgyc",
-    "title": "dem0n Smokes Donut from B Main on Ancient \u2013 Genius Lineup",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-08"
   }
 ]
