@@ -1,5 +1,68 @@
 [
   {
+    "id": "-tw5rlRnqVY",
+    "title": "aleksib inferno ct smoke lineup on cs2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-07"
+  },
+  {
+    "id": "OTAKZA4b5gE",
+    "title": "voca 200 IQ dust 2 strategy in cs2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-07"
+  },
+  {
+    "id": "P14KV650aUE",
+    "title": "WINDOW MIRAGE SMOKE LINEUP FOR CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-07"
+  },
+  {
+    "id": "wUgDJ9sZx24",
+    "title": "NAVI INFERNO CT SETUP FOR BANANA CONTROL IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-07"
+  },
+  {
+    "id": "oiy0xWkiMVg",
+    "title": "NOTA MIRAGE TRICK TO CLEAR THIS POSITION IN APPS",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-07"
+  },
+  {
+    "id": "xQvitWoSOeY",
+    "title": "WILDCARD DOUBLE PEEK TO CLEAR SHORT ON DUST2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-07"
+  },
+  {
+    "id": "Iit3r59HNl8",
+    "title": "PARIVISION INSANE INFERNO TRICK TO DOMINATE BANANA",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-07"
+  },
+  {
     "id": "qMYKjjxB6Fs",
     "title": "\ud83d\udd25tired73 (36-7) 2.95 Rating | avg 3.4K ELO | Mirage POV | Oct 23, 2026",
     "channel": "lim",
@@ -10,11 +73,47 @@
   },
   {
     "id": "n_Ee6xgXfPs",
-    "title": "DONK Returns to FACEIT at Rank #1",
+    "title": "Donk Looks like a Smurf in Rank #1",
     "channel": "nebula",
     "player": "donk",
     "team": null,
     "map": null,
+    "published": "2026-12-06"
+  },
+  {
+    "id": "ZITiIKue2oA",
+    "title": "BOOMBL4 NUKE HE NADE PUNISHES DOOR PEEK",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "nuke",
+    "published": "2026-12-06"
+  },
+  {
+    "id": "xFf_Z2dkQ0U",
+    "title": "betboom ancient t pistol strategy in cs2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-06"
+  },
+  {
+    "id": "Zh-zxDs6zXk",
+    "title": "g2 esports Mirage tactic to dominate ramp in cs2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-06"
+  },
+  {
+    "id": "LtmHc75NPD0",
+    "title": "JAME INFERNO AWP TIP TO PEEK MID IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
     "published": "2026-12-06"
   },
   {
@@ -63070,158 +63169,5 @@
     "team": null,
     "map": "dust2",
     "published": "2025-06-16"
-  },
-  {
-    "id": "mSicf23epOk",
-    "title": "\ud83d\ude2edonk 65Kills SoloQ + Full VOICE COMMS (Mirage) | FACEIT NA 2800 Elo | June 14, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "OMtar34M9fc",
-    "title": "dumau (20-8) Legacy vs LVG (Nuke) | BLAST.tv Austin Major 2025 #cs2 #pov",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "GaTBxuawFOc",
-    "title": "dumau (21-9) Legacy vs LVG (Inferno) | BLAST.tv Austin Major 2025 #cs2 #pov",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "DEW1H3AMAWo",
-    "title": "z4kr (20-3) (LVG vs Legacy) Dust2 | BLAST.tv Austin Major 2025",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "JkyHcftcd8o",
-    "title": "rain (22-10) FaZe vs The MongolZ (Anubis) | BLAST.tv Austin Major 2025",
-    "channel": "lim",
-    "player": "rain",
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "tboDBwzImd0",
-    "title": "\ud83d\udd25s1mple (18-11) FaZe vs The MongolZ (Ancient) | BLAST.tv Austin Major 2025",
-    "channel": "lim",
-    "player": "s1mple",
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "9q4tHMz1vP4",
-    "title": "\ud83d\udd25s1mple (19-7) FaZe vs The MongolZ (Anubis) | BLAST.tv Austin Major 2025",
-    "channel": "lim",
-    "player": "s1mple",
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "eVBZeerRtBk",
-    "title": "CS2 POV Demo FaZe S1mple (19/7) vs The MongolZ (de_anubis) @ BLAST.tv Austin Major 2025",
-    "channel": "pov_highlights",
-    "player": "s1mple",
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "yVV8C3z8upg",
-    "title": "ropz Flashes, flameZ FRAGS \u2013 Dust 2 Short is THEIRS \ud83d\udca5",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "KbEivzGnFos",
-    "title": "CT Push at Long? apEX + flameZ Make It Look EASY on Dust 2",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "thdLN6JieTw",
-    "title": "b1t\u2019s Inferno Utility Setup Is PRO LEVEL \ud83d\udd25\ud83d\udca8",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "ODPJ5LWZHzA",
-    "title": "z4kr\u2019s B Door Smoke Makes Rushing B FREE on Dust 2",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "adErIg3L9Hk",
-    "title": "This EliGE Flash Lets frozen DOMINATE B Main (Anubis)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-15"
-  },
-  {
-    "id": "eNaR6vbM2YQ",
-    "title": "donk (33-13) SoloQ NA Server (Dust2) | FACEIT NA 2600 Elo | June 13, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-14"
-  },
-  {
-    "id": "SIdFynLiBLE",
-    "title": "saadzin\u2019s Flash + Smoke = Easy Inferno B Site Push",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-14"
-  },
-  {
-    "id": "wCocYPqZBgQ",
-    "title": "These Dust 2 Nades from magixx BREAK A Site Defenses",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-14"
-  },
-  {
-    "id": "-Uc98Oq60c0",
-    "title": "rain\u2019s Ancient B Long Smoke Is ACTUALLY Perfect \ud83d\udca8",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-14"
   }
 ]
