@@ -1,5 +1,86 @@
 [
   {
+    "id": "t29AJnmnDbE",
+    "title": "PAIN GAMING GENIUS NUKE DOOR TACTIC",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "nuke",
+    "published": "2026-12-09"
+  },
+  {
+    "id": "W6YZCedbs3s",
+    "title": "MOLODOY DUST 2 B DOOR SMOKE LINEUP FOR CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-09"
+  },
+  {
+    "id": "XKhGzSooGk4",
+    "title": "Team Falcons Dust2 CT Setup for Short in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-09"
+  },
+  {
+    "id": "PzuE-7IJKZU",
+    "title": "SPIRIT Fast Mirage Apps Boost in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-09"
+  },
+  {
+    "id": "gM03y_l7byE",
+    "title": "broky DUST2 SMOKE FOR LONG CROSS IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-09"
+  },
+  {
+    "id": "ZoqTgyEJsWY",
+    "title": "TWISTZZ DUST2 MID DOOR SMOKE TO STOP DOOR PUSH",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-09"
+  },
+  {
+    "id": "flcXnOvy1OI",
+    "title": "910 MIRAGE SMOKE TO BLOCK OFF CT FOR POST PLANTS IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-09"
+  },
+  {
+    "id": "-kH8UtsaQ5s",
+    "title": "VITALITY 200 IQ MIRAGE STRATEGY IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-09"
+  },
+  {
+    "id": "r3bBLf0GcVk",
+    "title": "DEX MIRAGE MOLOTOV TO SLOW MID CONTROL",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-08"
+  },
+  {
     "id": "cUj-H4FnGic",
     "title": "TRAVIS INSANE DUST2 B SITE MOLOTOV IN CS2",
     "channel": "utility",
@@ -15798,7 +15879,7 @@
     "id": "JrRQeWv5bAc",
     "title": "\ud83d\udd25senzu (24-12) 1.38 Rating | avg 3.5K ELO | Ancient POV | Jul 20, 2026",
     "channel": "lim",
-    "player": "senzu",
+    "player": null,
     "team": null,
     "map": "ancient",
     "published": "2026-07-21"
@@ -29091,7 +29172,7 @@
     "id": "qvKNvGT4xcg",
     "title": "Senzu (27-13) rating: 2.0 (Ancient) | SoloQ avg 3750 Elo | Apr 4, 2026 | CS2 POV/DEMO",
     "channel": "lim",
-    "player": "senzu",
+    "player": null,
     "team": null,
     "map": "ancient",
     "published": "2026-04-05"
@@ -42375,7 +42456,7 @@
     "id": "fCc7lTdvGQ4",
     "title": "Senzu (29-11) rating: 2.08 (mirage) | FACEIT EU avg 2600 Elo | Dec 25, 2025 | CS2 POV/DEMO",
     "channel": "lim",
-    "player": "senzu",
+    "player": null,
     "team": null,
     "map": "mirage",
     "published": "2025-12-25"
@@ -45930,7 +46011,7 @@
     "id": "uiTApJIY-ME",
     "title": "Senzu (20-11) w/mzinho (mirage) | FACEIT EU avg 3028 Elo | Nov 25, 2025 | CS2 POV/DEMO",
     "channel": "lim",
-    "player": "senzu",
+    "player": null,
     "team": null,
     "map": "mirage",
     "published": "2025-11-27"
@@ -49719,7 +49800,7 @@
     "id": "rPVcmsaUcLo",
     "title": "CS2 POV Demo The MongolZ Senzu (30/15) vs Aurora (de_mirage) @ Thunderpick World Championship 2025",
     "channel": "pov_highlights",
-    "player": "senzu",
+    "player": null,
     "team": null,
     "map": "mirage",
     "published": "2025-10-27"
@@ -55920,7 +56001,7 @@
     "id": "sHj55oNRpxA",
     "title": "CS2 POV Demo The MongolZ Senzu (25/7) vs Aurora (de_nuke) @ Esports World Cup 2025",
     "channel": "pov_highlights",
-    "player": "senzu",
+    "player": null,
     "team": null,
     "map": "nuke",
     "published": "2025-08-27"
@@ -56316,7 +56397,7 @@
     "id": "qJdE_dcKqU8",
     "title": "Senzu (25-7) Rating:2.59! The MongolZ vs Aurora (nuke) | Esports World Cup 2025 Grand Finals",
     "channel": "lim",
-    "player": "senzu",
+    "player": null,
     "team": null,
     "map": "nuke",
     "published": "2025-08-24"
@@ -62211,7 +62292,7 @@
     "id": "bwdNSx4NB-Y",
     "title": "CS2 POV Demo The MongolZ Senzu (20/9) vs Vitality (de_mirage) @ BLAST.tv Austin Major 2025",
     "channel": "pov_highlights",
-    "player": "senzu",
+    "player": null,
     "team": null,
     "map": "mirage",
     "published": "2025-06-26"
@@ -62463,7 +62544,7 @@
     "id": "7Tgg2zojnpA",
     "title": "Senzu (20-9) The MongolZ vs Vitality (Mirage) | BLAST.tv Austin Major 2025 Grand Finals | CS2 POV",
     "channel": "lim",
-    "player": "senzu",
+    "player": null,
     "team": null,
     "map": "mirage",
     "published": "2025-06-24"
@@ -63025,131 +63106,5 @@
     "team": null,
     "map": "dust2",
     "published": "2025-06-17"
-  },
-  {
-    "id": "fSRnBffHDI0",
-    "title": "z4kr (31-5) Perfect World (Dust2) | Jun 17, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "vbis2Ga2kAA",
-    "title": "jks (24-7) w/AZR/pekz (Ancient) | FACEIT EU 3100 Elo | Jun 16, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "jks",
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "8nQ2w7BIBWE",
-    "title": "910 (16-12) The MongolZ vs G2 (Ancient) | BLAST.tv Austin Major 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "X3ySAIWEWl4",
-    "title": "ZywOo (22-6) Vitality vs VP (Dust2) | BLAST.tv Austin Major 2025",
-    "channel": "lim",
-    "player": "zywoo",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "lV4VDMXX3oo",
-    "title": "ropz (19-8) Vitality vs VP (Train) | BLAST.tv Austin Major 2025",
-    "channel": "lim",
-    "player": "ropz",
-    "team": null,
-    "map": null,
-    "published": "2025-06-17"
-  },
-  {
-    "id": "C4N-lYbXLsE",
-    "title": "This Smoke by VINI Makes A Site Entry FREE (Inferno)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "hvrrYQdg_NY",
-    "title": "lux Smokes Bracket from Ramp - Cleanest Setup on Inferno",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "OWTMcVlKdfA",
-    "title": "This Smoke Blocks Porch AND Short - stanislaw\u2019s Inferno Trick",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "KzA8-O1Ifpk",
-    "title": "You NEED This Fast Long Smoke from ZywOo (Dust 2 CT)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "MM9LEC6MJ9A",
-    "title": "tn1r SHUTS DOWN Palace Pushes With This Mirage Smoke",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "xgtjha4-fs8",
-    "title": "Easy B Control on Anubis - Just Copy magnojEZ\u2019s Smoke",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "bLW8vPtKr5Y",
-    "title": "Pro Utility Combo from b1t \u2013 Inferno Mid Control",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-17"
-  },
-  {
-    "id": "DRs7AYvwIGk",
-    "title": "Senzu (56-37) The MongolZ vs G2 (Dust2) | BLAST.tv Austin Major 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "senzu",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-16"
-  },
-  {
-    "id": "5TvVo-WI9I8",
-    "title": "apEX Molotovs the B Boost on Dust 2 - GENIUS Utility \ud83d\udd25",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-16"
   }
 ]
