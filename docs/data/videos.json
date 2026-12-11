@@ -1,5 +1,68 @@
 [
   {
+    "id": "FfG20gvZsQQ",
+    "title": "pro ancient utility to defend vs B RUSH",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-10"
+  },
+  {
+    "id": "Gg6dyqwxDZk",
+    "title": "spinx insane Mirage movement in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-10"
+  },
+  {
+    "id": "X2VLB9t04F0",
+    "title": "furia INSANE Anubis boost to peek A site in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "anubis",
+    "published": "2026-12-10"
+  },
+  {
+    "id": "eI_X_FErxZk",
+    "title": "DUST 2 B DOOR SMOKE LINEUP IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-10"
+  },
+  {
+    "id": "iqP5KkFR9dg",
+    "title": "THE CRAZIEST NUKE BOOST IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "nuke",
+    "published": "2026-12-10"
+  },
+  {
+    "id": "ECwfiIsvA4I",
+    "title": "HOW TO ENTRY ANUBIS B SITE LIKE A PRO",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "anubis",
+    "published": "2026-12-10"
+  },
+  {
+    "id": "XdXK8kaestM",
+    "title": "KARRIGAN DUST 2 B DOOR SMOKE LINEUP FOR CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-10"
+  },
+  {
     "id": "t29AJnmnDbE",
     "title": "PAIN GAMING GENIUS NUKE DOOR TACTIC",
     "channel": "utility",
@@ -62928,15 +62991,6 @@
     "published": "2025-06-19"
   },
   {
-    "id": "idZlOd_cHpU",
-    "title": "ultimate (45-25) Liquid vs MOUZ (Mirage) | BLAST.tv Austin Major 2025",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-19"
-  },
-  {
     "id": "Then3NqdyM8",
     "title": "CS2 POV Demo Vitality ZywOo (22/6) vs Virtus.pro (de_dust2) @ BLAST.tv Austin Major 2025",
     "channel": "pov_highlights",
@@ -62989,122 +63043,5 @@
     "team": null,
     "map": "dust2",
     "published": "2025-06-19"
-  },
-  {
-    "id": "Pu_thLBUzx0",
-    "title": "apEX\u2019s B Molotov COUNTERS the Boost on Dust 2",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-19"
-  },
-  {
-    "id": "OQBLbEd1CfI",
-    "title": "\ud83c\udf27rain w/karrigan/frozen vs ZywOo (Ancient) | FACEIT NA 3380 Elo | Jun 17, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "rain",
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "tQ8nZAnk4P0",
-    "title": "\ud83d\udd25donk (33-20) SoloQ vs Jba/hally (Mirage) | FACEIT NA 3300 Elo | June 17, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "0zd_OYviYHE",
-    "title": "donk (30-18) SoloQ NA + Full VOICE COMMS (Dust2) | FACEIT NA 2800 Elo | June 16, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "yGVkO9xOZnU",
-    "title": "\ud83d\udd25donk (33-14) SoloQ NA + Full VOICE COMMS (Mirage) | FACEIT NA 2880 Elo | June 16, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "6sLpP0Z2B5w",
-    "title": "\ud83d\udd25donk (45-19) SoloQ NA + Full VOICE COMMS (Mirage) | FACEIT NA 2900 Elo | June 16, 2025",
-    "channel": "lim",
-    "player": "donk",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "YEEpr8JUc0U",
-    "title": "s1mple Throws the CLEANEST Donut Smoke on Ancient",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "Fdm1s9c8koY",
-    "title": "Snax\u2019s Connector Smoke on Anubis is TOO CLEAN \ud83d\udca8",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "iAVNC2a6fCI",
-    "title": "This Outside Wall from saadzin Makes Nuke EASY for T Side",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "hDE1TBQe0h0",
-    "title": "dumau\u2019s Nuke Nades STOP Door Rushes Instantly \ud83d\udca5",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "xSOlJYwvE54",
-    "title": "The MongolZ Mid Run Boost on Ancient is INSANE \ud83d\udca5",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "Ocfrijuv-5U",
-    "title": "khan\u2019s CT Smoke Makes Mid to B FREE on Dust 2 \ud83d\udca8",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-18"
-  },
-  {
-    "id": "eIUdke5kN14",
-    "title": "\ud83d\ude31ADR180! donk (39-19) SoloQ NA +Full  VOICE COMMS (Dust2) | FACEIT NA 3200 Elo | June 16, 2025",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-17"
   }
 ]
