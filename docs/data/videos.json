@@ -1,5 +1,59 @@
 [
   {
+    "id": "rdWClBFlsI8",
+    "title": "zweih 200 IQ Inferno HE Nade in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-17"
+  },
+  {
+    "id": "EJVjkM176KU",
+    "title": "tN1R Ancient B Site Utility for Solo Execute - CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-17"
+  },
+  {
+    "id": "vnXs-jBXlg0",
+    "title": "AQUARS VAC ANCIENT WALLBANG IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-17"
+  },
+  {
+    "id": "ydJB1_R56Fw",
+    "title": "ETERNAL FIRE INFERNO BANANA CT SETUP IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-17"
+  },
+  {
+    "id": "cw6ewNHTa2A",
+    "title": "g2 ancient ct setup for cave in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-17"
+  },
+  {
+    "id": "QW4U4tpvdh8",
+    "title": "LATTO BANANA FLASH ON ANCIENT IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-16"
+  },
+  {
     "id": "JrFkRqnv4hs",
     "title": "donk Mirage smokes for A Site in CS2",
     "channel": "utility",
@@ -62856,51 +62910,6 @@
     "published": "2025-06-25"
   },
   {
-    "id": "-VrAiTOE_OI",
-    "title": "apEX (10-8) Vitality vs The MongolZ (Dust2) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "K9BYtwyE5qY",
-    "title": "\ud83d\udd25flameZ (18-8) Vitality vs The MongolZ (Dust2) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": "flamez",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "-8ZJT9ZPeUU",
-    "title": "ZywOo (18-8) Vitality vs The MongolZ (Dust2) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": "zywoo",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "t9GWgCkz7vE",
-    "title": "ropz (17-11) Vitality vs The MongolZ (Dust2) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": "ropz",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "8P8BgD4sQoM",
-    "title": "DONK drops 45k in a FACEIT game! donk POV with COMMs (Mirage)",
-    "channel": "nebula",
-    "player": "donk",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-25"
-  },
-  {
     "id": "71sAM_qaang",
     "title": "PROS Use This Fast Anubis Molotov to Stop Connector Pushes",
     "channel": "utility",
@@ -62926,77 +62935,5 @@
     "team": null,
     "map": "ancient",
     "published": "2025-06-25"
-  },
-  {
-    "id": "Q828o-f37Gc",
-    "title": "How to Get Free Info From Connector on Anubis (CT Jump Spot)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "SF0Nrx82CSQ",
-    "title": "hallzerk\u2019s Mid Camera Smoke DENIES Info on Anubis (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "Gimh4XxHUi4",
-    "title": "woxic\u2019s Flash DOMINATES Mid Fights on Anubis",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "YFeKIY0XpQU",
-    "title": "NiKo\u2019s Perfect Pit Smoke on Inferno Makes A Site FREE (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "rA_pVQD9RF0",
-    "title": "mezii (20-7) Vitality vs The MongolZ (Dust2) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-24"
-  },
-  {
-    "id": "7Tgg2zojnpA",
-    "title": "Senzu (20-9) The MongolZ vs Vitality (Mirage) | BLAST.tv Austin Major 2025 Grand Finals | CS2 POV",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-24"
-  },
-  {
-    "id": "nICv3IGf1lo",
-    "title": "Stewie2K\u2019s Dust 2 Flash BLINDS CTs Before Dropping (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-24"
-  },
-  {
-    "id": "e4QhooCJGOs",
-    "title": "chopper\u2019s B Door Smoke and Flash Wins Site on Dust 2 (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-24"
   }
 ]
