@@ -1,5 +1,95 @@
 [
   {
+    "id": "27npl-E0KYU",
+    "title": "\ud83d\udd25jabbi (34-14) 1.79 Rating | avg 3.4K ELO | Nuke POV | Dec 17, 2026",
+    "channel": "lim",
+    "player": null,
+    "team": null,
+    "map": "nuke",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "qY8Pt_T9qkk",
+    "title": "\ud83d\udd25donk (25-17) 1.60 Rating | avg 3.3K ELO | Dust2 POV | Dec 18, 2026",
+    "channel": "lim",
+    "player": "donk",
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "xt7ifF1ZCb4",
+    "title": "furia smart inferno trick play in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "ZNsLHcLWzGM",
+    "title": "mouz 200 IQ Dust 2 boost in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "Bigv1-rejKk",
+    "title": "nota Ancient Mid jump spot for FREE info in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "wzPTwn--DYU",
+    "title": "SPINX NUKE NADES YOU NEED TO USE FOR CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "nuke",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "O5iCk3Bb1Fs",
+    "title": "100 thieves inferno banana smoke break tactic in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "oWO19EPstBc",
+    "title": "\ud83d\udd25molodoy (26-9) 1.99 Rating | avg 2.8K ELO | Inferno POV | Dec 17, 2026",
+    "channel": "lim",
+    "player": "molodoy",
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-17"
+  },
+  {
+    "id": "OAek3ov8Qus",
+    "title": "HOW 100 thieves take short on dust2 in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-17"
+  },
+  {
+    "id": "2yYJbNgikPw",
+    "title": "CS2 ANCIENT A SITE SMOKES LINEUP",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-17"
+  },
+  {
     "id": "rdWClBFlsI8",
     "title": "zweih 200 IQ Inferno HE Nade in CS2",
     "channel": "utility",
@@ -62766,24 +62856,6 @@
     "published": "2025-06-26"
   },
   {
-    "id": "1ilSiVuO7o0",
-    "title": "jks (27-9) w/AZR/pekz + VOICE COMMS (Nuke) | FACEIT EU 3200 Elo | Jun 25, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "jks",
-    "team": null,
-    "map": "nuke",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "bwdNSx4NB-Y",
-    "title": "CS2 POV Demo The MongolZ Senzu (20/9) vs Vitality (de_mirage) @ BLAST.tv Austin Major 2025",
-    "channel": "pov_highlights",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-26"
-  },
-  {
     "id": "Kx99shSxI2A",
     "title": "Jame\u2019s Dust 2 A Boost Is GENIUS (CS2)",
     "channel": "utility",
@@ -62818,122 +62890,5 @@
     "team": null,
     "map": "dust2",
     "published": "2025-06-26"
-  },
-  {
-    "id": "W7yEkUbhzVc",
-    "title": "Insane Ancient Mid Angle - See T\u2019s Shadow First (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "46WOshU3e5g",
-    "title": "bodyy\u2019s Mirage A Smokes From T Mid Change Everything (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "PKLav47wsYw",
-    "title": "How to Smoke Right B Site on Anubis (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "ARkbatM3lM0",
-    "title": "XANTARES\u2019 HE Nade BREAKS Smokes and HURTS Canals Pushes (Anubis CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "rTiZwgqoC2E",
-    "title": "Blitz\u2019s Inferno Long Smoke When Brackets Is Smoked (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "5dJnKafakQ0",
-    "title": "ZywOo (10-10) Vitality vs The MongolZ (Inferno) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": "zywoo",
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "txSkLT_8sL4",
-    "title": "ropz (12-12) Vitality vs The MongolZ (Inferno) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": "ropz",
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "HSq0MjRTHdg",
-    "title": "mezii (21-12) Vitality vs The MongolZ (Inferno) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "sREr-1xnb10",
-    "title": "\ud83d\udd25flameZ (21-9) Vitality vs The MongolZ (Inferno) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": "flamez",
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "6AOcNDuRKAw",
-    "title": "apEX (17-11) Vitality vs The MongolZ (Inferno) | BLAST.tv Austin Major 2025 Grand Finals",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "71sAM_qaang",
-    "title": "PROS Use This Fast Anubis Molotov to Stop Connector Pushes",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "bB4WxoNCLA0",
-    "title": "Fast Anubis Top Connector Molotov to Block CTs (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-25"
-  },
-  {
-    "id": "TMYsM63fYUk",
-    "title": "Rush B FAST on Ancient With This Cave Smoke (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-06-25"
   }
 ]
