@@ -1,5 +1,77 @@
 [
   {
+    "id": "rd1c3zQFj6I",
+    "title": "Donk Really Wants Rank #1 Back",
+    "channel": "nebula",
+    "player": "donk",
+    "team": null,
+    "map": null,
+    "published": "2026-12-19"
+  },
+  {
+    "id": "cIQWxVVDcPs",
+    "title": "TWISTZZ INSANE INFERNO BANANA SMOKE FROM LONG",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-19"
+  },
+  {
+    "id": "4fY38cKdP3k",
+    "title": "HOW TO GET INFO SAFELY MID ON DUST2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-19"
+  },
+  {
+    "id": "fcZQWnvVAX8",
+    "title": "lux Mirage smoke to BLOCK triple in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-19"
+  },
+  {
+    "id": "xM5rrPBSkQ0",
+    "title": "FAZE inferno ct strategy to defend apps in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-19"
+  },
+  {
+    "id": "d39St1ekqyk",
+    "title": "zywoo mirage window smoke lineup for CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-19"
+  },
+  {
+    "id": "lyN6OxHOAN8",
+    "title": "\ud83d\udd25molodoy (25-9) 1.89 Rating | avg 3.1K ELO | Mirage POV | Dec 18, 2026",
+    "channel": "lim",
+    "player": "molodoy",
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "IgKaqXnPk1M",
+    "title": "\ud83d\udd25kashl1d (21-8) 1.53 Rating | avg 3.3K ELO | Mirage POV | Dec 16, 2026",
+    "channel": "lim",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-18"
+  },
+  {
     "id": "27npl-E0KYU",
     "title": "\ud83d\udd25jabbi (34-14) 1.79 Rating | avg 3.4K ELO | Nuke POV | Dec 17, 2026",
     "channel": "lim",
@@ -15,6 +87,33 @@
     "player": "donk",
     "team": null,
     "map": "dust2",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "THMnphaWUbg",
+    "title": "FURIA DUST 2 SMOKES TO ENTRY OUT MID",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "8SMXkuz9VpM",
+    "title": "fallen ancient b smokes in cs2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-18"
+  },
+  {
+    "id": "-m7humYnTJc",
+    "title": "falcons genius Ancient Mid CT Setup in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
     "published": "2026-12-18"
   },
   {
@@ -62775,15 +62874,6 @@
     "published": "2025-06-27"
   },
   {
-    "id": "i6AziIxN8E0",
-    "title": "ropz (21-12) Vitality vs MOUZ (Mirage) | BLAST.tv Austin Major 2025 Semi-Final",
-    "channel": "lim",
-    "player": "ropz",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-27"
-  },
-  {
     "id": "7cO0F5x387Y",
     "title": "m0NESY\u2019s Inferno Mid Flash + Arch Smoke Combo!",
     "channel": "utility",
@@ -62809,86 +62899,5 @@
     "team": null,
     "map": "inferno",
     "published": "2025-06-27"
-  },
-  {
-    "id": "czxs4cLQcNs",
-    "title": "Essential Mirage Mid Control Nades From Top Mid",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-27"
-  },
-  {
-    "id": "D1FHfwrItOY",
-    "title": "Nobody Expects Double HEs From Ticket on Mirage\u2026",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-27"
-  },
-  {
-    "id": "9S6ej7IkdKA",
-    "title": "NaVi iM Smokes Mid to B So His Team Can Push Instantly (Dust 2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-27"
-  },
-  {
-    "id": "EesWoJMcrrg",
-    "title": "How to Punish B Jump Spotters on Mirage Like a Pro (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-27"
-  },
-  {
-    "id": "Nk_HF99Q6gY",
-    "title": "kyousuke (26-12) w/sh1nejezzz (mirage) | FACEIT 3800 Elo | Jun 12, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "kyousuke",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "Kx99shSxI2A",
-    "title": "Jame\u2019s Dust 2 A Boost Is GENIUS (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "lorcymJxIu0",
-    "title": "Vitality\u2019s Mirage Trick to Deny Connector Control (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "0oxUf2MK52A",
-    "title": "Falcons\u2019 Inferno B Pop is TOO FAST to Stop - CS2 Pro Strat Breakdown",
-    "channel": "strategy",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-06-26"
-  },
-  {
-    "id": "UfzB-C87I2U",
-    "title": "ropz Uses This Mid Door Smoke to Control Dust 2 (CS2)",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-26"
   }
 ]
