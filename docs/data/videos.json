@@ -1,5 +1,59 @@
 [
   {
+    "id": "GFSBD3kiz4M",
+    "title": "blameF Ancient movement mid you need to know",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-22"
+  },
+  {
+    "id": "A8SCqv780m0",
+    "title": "the BEST dust2 boost to hold short in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-22"
+  },
+  {
+    "id": "6IxT31ni-wM",
+    "title": "THE NUKE BOOST YOU NEED TO USE IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "nuke",
+    "published": "2026-12-22"
+  },
+  {
+    "id": "qucSIjD_Peo",
+    "title": "BIG Ancient mid ct setup in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-22"
+  },
+  {
+    "id": "qd-G1oyfYog",
+    "title": "BEST DUST 2 POSITION TO PLAY B SITE IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-22"
+  },
+  {
+    "id": "4OaZrBtsSDw",
+    "title": "apEX Inferno Smoke for ZywOo Banana Entry",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
+    "published": "2026-12-22"
+  },
+  {
     "id": "QYZzlo5PdJo",
     "title": "\ud83d\udd25kennys (24-7) 2.17 Rating | avg 2.8K ELO | Ancient POV | Dec 21, 2026",
     "channel": "lim",
@@ -15,6 +69,15 @@
     "player": "molodoy",
     "team": null,
     "map": "dust2",
+    "published": "2026-12-21"
+  },
+  {
+    "id": "tHPwQqYtA-k",
+    "title": "CS2 INFERNO CT SMOKE FOR BANANA RUSH",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
     "published": "2026-12-21"
   },
   {
@@ -62775,51 +62838,6 @@
     "published": "2025-07-01"
   },
   {
-    "id": "_voNtVEpxUE",
-    "title": "EliGE (30-15) VOICE COMMS @ FACEIT NA 2800 Elo (mirage) | Jun 26, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-30"
-  },
-  {
-    "id": "B4VD2t3pXj4",
-    "title": "kyousuke (30-16) w/sh1nejezzz (Train) | FACEIT 3700 Elo | Jun 29, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "kyousuke",
-    "team": null,
-    "map": null,
-    "published": "2025-06-30"
-  },
-  {
-    "id": "jl6f7VsLQBw",
-    "title": "kyousuke (25-10) w/sh1nejezzz (mirage) | FACEIT 3630 Elo | Jun 29, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "kyousuke",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-30"
-  },
-  {
-    "id": "a6y7ie9Elfo",
-    "title": "CS2 POV Demo Vitality ZywOo (21/10) vs MOUZ (de_train) @ BLAST.tv Austin Major 2025",
-    "channel": "pov_highlights",
-    "player": "zywoo",
-    "team": null,
-    "map": null,
-    "published": "2025-06-30"
-  },
-  {
-    "id": "Dy6xwogrnXk",
-    "title": "jL carries w0nderful and Manager in 3500 ELO FACEIT! jL POV with COMMs",
-    "channel": "nebula",
-    "player": null,
-    "team": null,
-    "map": null,
-    "published": "2025-06-30"
-  },
-  {
     "id": "Lqnz8eN0IIE",
     "title": "EliGE\u2019s A Main Molotov on Anubis Sets Up a Free Kill!",
     "channel": "utility",
@@ -62836,59 +62854,5 @@
     "team": null,
     "map": "nuke",
     "published": "2025-06-30"
-  },
-  {
-    "id": "Z806st9O9I4",
-    "title": "FalleN\u2019s Nuke Smoke Lets His Teammate Cross T Red!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-06-30"
-  },
-  {
-    "id": "ki1A6FmiXb8",
-    "title": "donk\u2019s Mirage Flash Catches Underpass Players Every Time!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-06-30"
-  },
-  {
-    "id": "vNDkpJ-WSmw",
-    "title": "Jame\u2019s Dust 2 Nade Setup Destroys A Site!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-30"
-  },
-  {
-    "id": "9arm8TBYQC8",
-    "title": "How nqz Smokes B Fast on Anubis for the Perfect Rush!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-30"
-  },
-  {
-    "id": "_jzSVuS02_8",
-    "title": "This A Main Smoke From mzinho Shuts Down CT Vision on Anubis",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-06-30"
-  },
-  {
-    "id": "93L6ua2jZd0",
-    "title": "rain\u2019s Perfect B Door Smoke and Flash on Dust 2!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-06-29"
   }
 ]
