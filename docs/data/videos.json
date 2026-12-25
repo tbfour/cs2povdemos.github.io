@@ -1,5 +1,59 @@
 [
   {
+    "id": "gSpXy3EsaQs",
+    "title": "Team Liquid Duo Mid Anubis CT Setup in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "anubis",
+    "published": "2026-12-25"
+  },
+  {
+    "id": "0SFvtymjJ2c",
+    "title": "This Mirage smoke wins CT pistol rounds",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-25"
+  },
+  {
+    "id": "p-MbeqX6O8I",
+    "title": "PRO cs2 mirage eco tactic for free plants",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-25"
+  },
+  {
+    "id": "dQFY-8QMHws",
+    "title": "AX1LE DUST2 B DOOR SMOKE IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-25"
+  },
+  {
+    "id": "wBacxkrotDs",
+    "title": "donk (19-4) 3.49 Rating | 13-0 on Mirage | FACEIT CS2 POV",
+    "channel": "lim",
+    "player": "donk",
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-24"
+  },
+  {
+    "id": "7YJbKswYE_8",
+    "title": "\ud83d\udd25donk (34-20) 1.28 Rating | avg 3.2K ELO | Mirage POV | Dec 24, 2026",
+    "channel": "lim",
+    "player": "donk",
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-24"
+  },
+  {
     "id": "hfAFIJTy29k",
     "title": "\ud83d\udd25Jame (32-13) w/nota | avg 3.1K ELO | Dust2 POV | Dec 21, 2026",
     "channel": "lim",
@@ -24,6 +78,33 @@
     "player": "donk",
     "team": null,
     "map": "anubis",
+    "published": "2026-12-24"
+  },
+  {
+    "id": "zvWR5yfxyXA",
+    "title": "100 thieves NUKE Pistol Tactic for CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "nuke",
+    "published": "2026-12-24"
+  },
+  {
+    "id": "pE17z1Zz9pE",
+    "title": "cs2 nuke ramp flashes you need to know",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "nuke",
+    "published": "2026-12-24"
+  },
+  {
+    "id": "wBajekQkHNM",
+    "title": "WESTMELON Inferno Banana Nades for CT Control",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "inferno",
     "published": "2026-12-24"
   },
   {
@@ -12828,7 +12909,7 @@
     "id": "_pQgDv9uxcY",
     "title": "\ud83d\udd25Jimpphat (29-14) 1.92 Rating | avg 3.2K ELO | Mirage POV | Aug 22, 2026",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": null,
     "team": null,
     "map": "mirage",
     "published": "2026-08-24"
@@ -13098,7 +13179,7 @@
     "id": "SPnZOX0rYsk",
     "title": "\ud83d\udd25Jimpphat (27-5) 1.94 Rating | avg 3.1K ELO | Anubis POV | Aug 21, 2026",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": null,
     "team": null,
     "map": "anubis",
     "published": "2026-08-22"
@@ -14655,7 +14736,7 @@
     "id": "MeI-qy07oLQ",
     "title": "\ud83d\udd25Jimpphat (24-8) 1.49 Rating | avg 2.9K ELO | Mirage POV | Aug 8, 2026",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": null,
     "team": null,
     "map": "mirage",
     "published": "2026-08-09"
@@ -16959,7 +17040,7 @@
     "id": "eChy-yiOpmI",
     "title": "\ud83d\udd25Jimpphat (42-13) 1.81 Rating | avg 3.0K ELO | Mirage POV | Jul 21, 2026",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": null,
     "team": null,
     "map": "mirage",
     "published": "2026-07-21"
@@ -17526,7 +17607,7 @@
     "id": "wnCQ7yfLILM",
     "title": "\ud83d\udd25Jimpphat (32-19) 1.53 Rating | avg 3.7K ELO | Anubis POV | Jul 16, 2026",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": null,
     "team": null,
     "map": "anubis",
     "published": "2026-07-17"
@@ -39675,7 +39756,7 @@
     "id": "4uwXdEVY3WI",
     "title": "Jimpphat (23-9) w/torzsi FACEIT 3440 ELO matchup (nuke) | Jan 19, 2026 | CS2 POV/DEMO",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": null,
     "team": null,
     "map": "nuke",
     "published": "2026-01-20"
@@ -40062,7 +40143,7 @@
     "id": "y2s37JfOOLQ",
     "title": "Jimpphat (22-4) FACEIT 3600 ELO matchup (ancient) | Jan 5, 2026 | CS2 POV/DEMO",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": null,
     "team": null,
     "map": "ancient",
     "published": "2026-01-18"
@@ -41727,7 +41808,7 @@
     "id": "gDaCDHaxa8g",
     "title": "Jimpphat (30-10) FACEIT 3310 ELO matchup (mirage) | Jan 4, 2026 | CS2 POV/DEMO",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": null,
     "team": null,
     "map": "mirage",
     "published": "2026-01-07"
@@ -42789,7 +42870,7 @@
     "id": "ZIohdXaJJeQ",
     "title": "Jimpphat (23-6) FACEIT 3260 ELO matchup (nuke) | Dec 31, 2025 | CS2 POV/DEMO",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": null,
     "team": null,
     "map": "nuke",
     "published": "2026-01-01"
@@ -43381,20 +43462,20 @@
   },
   {
     "id": "0J4dJ6IswVw",
-    "title": "donk (35-13) with Keystrokes Visualized (Ancient) FACEIT Ranked | (Ep.17)",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "ancient",
+    "map": null,
     "published": "2025-12-27"
   },
   {
     "id": "LfYNB52Bx3Y",
-    "title": "\ud83d\udd25donk (20-7) faceit avg 3640 Elo (Dust2) | Dec 26, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-27"
   },
   {
@@ -43480,20 +43561,20 @@
   },
   {
     "id": "rt2De9Tlo6o",
-    "title": "nocries (39-11) Rating: 2.82 (mirage) | Dec 26, 2025 | #cs2 #nocries",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "nocries",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-26"
   },
   {
     "id": "Plm0LaBz6-w",
-    "title": "\ud83d\udd25donk (32-18) faceit avg 3192 Elo (Dust2) | Dec 25, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-26"
   },
   {
@@ -43570,54 +43651,54 @@
   },
   {
     "id": "fCc7lTdvGQ4",
-    "title": "Senzu (29-11) rating: 2.08 (mirage) | FACEIT EU avg 2600 Elo | Dec 25, 2025 | CS2 POV/DEMO",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": null,
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-25"
   },
   {
     "id": "e0ZrpT2gzh8",
-    "title": "\ud83d\udd25donk (39-24) faceit soloQ avg 3233 Elo (Dust2) | Dec 25, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-25"
   },
   {
     "id": "c5VJGS1JdM0",
-    "title": "Matheos (29-7) Rating: 2.83 (Inferno) | FACEIT avg 3130 Elo #cs2 #CPHWolves #matheos",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": null,
+    "player": "deleted",
     "team": null,
-    "map": "inferno",
+    "map": null,
     "published": "2025-12-25"
   },
   {
     "id": "-f5cQfmVXg4",
-    "title": "\ud83d\udd25donk (40-22) faceit soloQ avg 3460 Elo (Dust2) | Dec 24, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-25"
   },
   {
     "id": "o4zTMV1-TN8",
-    "title": "s1mple (44-21) SoloQ avg 3086 Elo (Inferno) | Dec 24, 2025 #cs2 #s1mple",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "s1mple",
+    "player": "deleted",
     "team": null,
-    "map": "inferno",
+    "map": null,
     "published": "2025-12-25"
   },
   {
     "id": "rqYB4q5dTNI",
-    "title": "s1mple (24-6) SoloQ avg 3174 Elo (Train) | Dec 24, 2025 #cs2 #s1mple",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "s1mple",
+    "player": "deleted",
     "team": null,
     "map": null,
     "published": "2025-12-25"
@@ -43687,65 +43768,65 @@
   },
   {
     "id": "QoBJ-EnpePM",
-    "title": "\ud83d\udd25donk (26-14) faceit soloQ avg 3280 Elo (mirage) | Dec 24, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-24"
   },
   {
     "id": "852PdWbyAfk",
-    "title": "NiKo (42-15) plays Valve Matchmaking (Inferno) | Dec 22, 2025 #cs2 #niko",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "niko",
+    "player": "deleted",
     "team": null,
-    "map": "inferno",
+    "map": null,
     "published": "2025-12-24"
   },
   {
     "id": "0wBDpd6SY1w",
-    "title": "\ud83d\udd25donk (26-13) faceit soloQ avg 3100 Elo (Dust2) | Dec 24, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-24"
   },
   {
     "id": "Bw98HJpUTZU",
-    "title": "jcobbb (37-15) Rating: 2.16 (Dust2) | FACEIT avg 3252 Elo | Dec 23, 2025 #faze #jcobbb",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "jcobbb",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-24"
   },
   {
     "id": "JUegTNS3I6I",
-    "title": "\ud83d\udd25donk (34-23) faceit avg 3280 Elo (Mirage) | Dec 23, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-24"
   },
   {
     "id": "U0_8EDuKkW8",
-    "title": "s1mple (25-10) SoloQ avg 3200 Elo (Dust2) | Dec 23, 2025 #cs2 #s1mple",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "s1mple",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-24"
   },
   {
     "id": "5BJwlODt7rw",
-    "title": "lan (38-21) w/ChildKing (Dust2) | 5E Pro League | Dec 22, 2025 #cs2 #pov",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": null,
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-24"
   },
   {
@@ -43858,38 +43939,38 @@
   },
   {
     "id": "Ky2aaQMhyeo",
-    "title": "s1mple (29-21) SoloQ avg 3442 Elo (Mirage) | Dec 23, 2025 #cs2 #s1mple",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "s1mple",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-23"
   },
   {
     "id": "caWBnjr8QGQ",
-    "title": "s1mple (22-15) SoloQ avg 3181 Elo (Dust2) | Dec 22, 2025 #cs2 #s1mple",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "s1mple",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-23"
   },
   {
     "id": "SH729z8mi24",
-    "title": "\ud83d\udd25donk (30-16) faceit avg 3385 Elo (Ancient) | Dec 22, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "ancient",
+    "map": null,
     "published": "2025-12-23"
   },
   {
     "id": "QrnqFTSwGZs",
-    "title": "\ud83d\udd25donk (29-7) vs jcobbb avg 3516.5 Elo (mirage) | Dec 22, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-23"
   },
   {
@@ -44002,38 +44083,38 @@
   },
   {
     "id": "i4YZAAY5ZB8",
-    "title": "s1mple (40-26) SoloQ avg 3400 Elo (Mirage) | Dec 22, 2025 #cs2 #s1mple",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "s1mple",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-22"
   },
   {
     "id": "7gRJY1818rw",
-    "title": "s1mple (23-15) SoloQ avg 3050 Elo (Mirage) | Dec 22, 2025 #cs2 #s1mple",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "s1mple",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-22"
   },
   {
     "id": "Rl1Tv6y7whs",
-    "title": "jcobbb (37-12) Rating: 2.51 (Ancient) | FACEIT avg 3370 Elo | Dec 22, 2025 #faze #jcobbb",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "jcobbb",
+    "player": "deleted",
     "team": null,
-    "map": "ancient",
+    "map": null,
     "published": "2025-12-22"
   },
   {
     "id": "ipX63VjJ88M",
-    "title": "\ud83d\udd25donk (24-12) w/magixx avg 3500 Elo (Dust2) | Dec 22, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-22"
   },
   {
@@ -44128,29 +44209,29 @@
   },
   {
     "id": "gcQGLQqC7VE",
-    "title": "EU #1 - PitterParker 4542 Elo | Rating: 1.88 (nuke) | avg 3566.5 Elo Lobby | #cs2 #faceit #top1",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": null,
+    "player": "deleted",
     "team": null,
-    "map": "nuke",
+    "map": null,
     "published": "2025-12-21"
   },
   {
     "id": "JkO2h8ps2E8",
-    "title": "m0NESY (27-9) w/b1t avg 3430 Elo (Dust2) | Dec 21, 2025 #cs2 #m0nesy",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "m0nesy",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-21"
   },
   {
     "id": "6oiiDJJRF5c",
-    "title": "m0NESY (30-23) w/b1t avg 3310 Elo (mirage) | Dec 20, 2025 #cs2 #m0nesy",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "m0nesy",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-21"
   },
   {
@@ -44263,74 +44344,74 @@
   },
   {
     "id": "RxRUmMs5gWM",
-    "title": "b1t (36-13) w/m0NESY (mirage) | FACEIT 3310 Elo | Dec 20, 2025 | CS2 POV/DEMO",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "b1t",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-20"
   },
   {
     "id": "24qihlAwPHM",
-    "title": "m0NESY (26-14) w/b1t avg 3570 Elo (Ancient) | Dec 20, 2025 #cs2 #m0nesy",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "m0nesy",
+    "player": "deleted",
     "team": null,
-    "map": "ancient",
+    "map": null,
     "published": "2025-12-20"
   },
   {
     "id": "rU0LdfgRPMY",
-    "title": "b1t (34-15) w/m0NESY (Ancient) | FACEIT 3570 Elo | Dec 20, 2025 | CS2 POV/DEMO",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "b1t",
+    "player": "deleted",
     "team": null,
-    "map": "ancient",
+    "map": null,
     "published": "2025-12-20"
   },
   {
     "id": "9PF8-9bmqcM",
-    "title": "Jimpphat (30-10) FACEIT 3298 ELO matchup (mirage) | Dec 16, 2025 | CS2 POV/DEMO",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "jimpphat",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-20"
   },
   {
     "id": "g0GY-BmcTf4",
-    "title": "kyousuke (26-12) SoloQ avg 3720 Elo (team: smooya/tabseN) (Ancient) | Dec 17, 2025 #cs2 #kyousuke",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "kyousuke",
+    "player": "deleted",
     "team": null,
-    "map": "ancient",
+    "map": null,
     "published": "2025-12-20"
   },
   {
     "id": "UvyMXo8bPwA",
-    "title": "jcobbb (36-14) Rating: 2.24 (mirage) | FACEIT avg 3120 Elo | Dec 19, 2025 #faze #jcobbb",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "jcobbb",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-20"
   },
   {
     "id": "DiEiDhuQzLY",
-    "title": "zont1x (31-10) SoloQ + VOICE COMMS (Nuke) | FACEIT 3080 ELO | Dec 19, 2025 | CS2 POV #spirit",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "zont1x",
+    "player": "deleted",
     "team": null,
-    "map": "nuke",
+    "map": null,
     "published": "2025-12-20"
   },
   {
     "id": "EFIhhQouTYU",
-    "title": "b1t (51-28) Rating: 1.80 (Dust2) | FACEIT 3480 Elo | Dec 18, 2025 | CS2 POV/DEMO",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "b1t",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-20"
   },
   {
@@ -44425,20 +44506,20 @@
   },
   {
     "id": "Kj7favDfHnY",
-    "title": "magixx (31-8) FACEIT avg 2860 Elo (mirage) | Dec 18, 2025 | CS2 POV/DEMO",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": null,
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-19"
   },
   {
     "id": "99wqLsN3bKY",
-    "title": "MaiL09 (33-10) Rating 2.65 (Mirage) | FACEIT avg 3330 Elo | Dec 18, 2025 #mail09",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "mail09",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-19"
   },
   {
@@ -44524,29 +44605,29 @@
   },
   {
     "id": "SYwKbpJDSps",
-    "title": "zont1x (31-22) SoloQ + VOICE COMMS (Overpass) | FACEIT 3400 ELO | Dec 18, 2025 | CS2 POV #spirit",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "zont1x",
+    "player": "deleted",
     "team": null,
-    "map": "overpass",
+    "map": null,
     "published": "2025-12-18"
   },
   {
     "id": "H8pMAyJ3XoE",
-    "title": "jcobbb (32-14) Rating: 2.04 (mirage) | FACEIT avg 3230 Elo | Dec 17, 2025 #faze #jcobbb",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "jcobbb",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-18"
   },
   {
     "id": "yvGzLWKi-zI",
-    "title": "rain (28-14) w/olofmeister (mirage) | FACEIT avg 3216 Elo | Dec 18, 2025 #cs2 #rain",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "rain",
+    "player": "deleted",
     "team": null,
-    "map": "mirage",
+    "map": null,
     "published": "2025-12-18"
   },
   {
@@ -44668,20 +44749,20 @@
   },
   {
     "id": "PVB57WFQQ1w",
-    "title": "rain (24-9) w/olofmeister/f0rest (nuke) | FACEIT avg 3050 Elo | Dec 16, 2025 #cs2 #rain",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "rain",
+    "player": "deleted",
     "team": null,
-    "map": "nuke",
+    "map": null,
     "published": "2025-12-17"
   },
   {
     "id": "mTOuo_zIEAU",
-    "title": "device (23-9) avg 3000 Elo (Inferno) | Dec 16, 2025 #cs2 #astralis #device #100t",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "device",
+    "player": "deleted",
     "team": null,
-    "map": "inferno",
+    "map": null,
     "published": "2025-12-17"
   },
   {
@@ -44848,56 +44929,56 @@
   },
   {
     "id": "zIcsl4H2i6w",
-    "title": "f0rest (21-9) w/rain/olofmeister/friberg (Dust2) | FACEIT 3320 Elo | Dec 10, 2025 | CS2 POV/DEMO",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "f0rest",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-15"
   },
   {
     "id": "8VEHtswClBM",
-    "title": "device (30-16) avg 3280 Elo (Overpass) | Dec 15, 2025 #cs2 #astralis #device #100t",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "device",
+    "player": "deleted",
     "team": null,
-    "map": "overpass",
+    "map": null,
     "published": "2025-12-15"
   },
   {
     "id": "NSrmBhB82zI",
-    "title": "\ud83d\udd25donk (43-21) SoloQ avg 3270 Elo (Dust2) | Dec 13, 2025 #cs2 #donk",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "donk",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-15"
   },
   {
     "id": "3evJzRlDE4w",
-    "title": "mezii (23-8) Vitality vs FaZe (Inferno) | StarLadder Budapest Major 2025 #cs2 #mezii",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": null,
+    "player": "deleted",
     "team": null,
-    "map": "inferno",
+    "map": null,
     "published": "2025-12-15"
   },
   {
     "id": "HTFN1VCKdZY",
-    "title": "ZywOo (17-8) Vitality vs FaZe (Dust2) | StarLadder Budapest Major 2025 #cs2 #zywoo",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "zywoo",
+    "player": "deleted",
     "team": null,
-    "map": "dust2",
+    "map": null,
     "published": "2025-12-15"
   },
   {
     "id": "4qdCiBKBFac",
-    "title": "ropz (22-7) Vitality vs FaZe (Overpass) | StarLadder Budapest Major 2025 #cs2 #ropz",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "ropz",
+    "player": "deleted",
     "team": null,
-    "map": "overpass",
+    "map": null,
     "published": "2025-12-15"
   },
   {
@@ -44983,11 +45064,11 @@
   },
   {
     "id": "nGRf-lRyzyc",
-    "title": "Twistzz (20-10) FaZe vs NAVI (Inferno) | StarLadder Budapest Major 2025 #cs2 #Twistzz #faze",
+    "title": "Deleted video",
     "channel": "lim",
-    "player": "twistzz",
+    "player": "deleted",
     "team": null,
-    "map": "inferno",
+    "map": null,
     "published": "2025-12-14"
   },
   {
@@ -62712,42 +62793,6 @@
     "published": "2025-07-03"
   },
   {
-    "id": "Mv9tXuHECb0",
-    "title": "jks (24-11) w/SPUNJ/AZR + VOICE COMMS (Ancient) | FACEIT EU 3350 Elo | July 1, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "jks",
-    "team": null,
-    "map": "ancient",
-    "published": "2025-07-03"
-  },
-  {
-    "id": "yYuDkM0hyck",
-    "title": "broky (22-8) SoloQ VOICE COMMS (Dust2) | FACEIT avg 3200 Elo | July 2, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "broky",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-07-03"
-  },
-  {
-    "id": "L0KPUuvukJk",
-    "title": "broky (27-10) SoloQ VOICE COMMS (nuke) | FACEIT avg 3200 Elo | July 2, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "broky",
-    "team": null,
-    "map": "nuke",
-    "published": "2025-07-03"
-  },
-  {
-    "id": "xpSO3n1TsTg",
-    "title": "CS2 POV Demo Spirit donk (23/16) vs MOUZ (de_dust2) @ BLAST.tv Austin Major 2025",
-    "channel": "pov_highlights",
-    "player": "donk",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-07-03"
-  },
-  {
     "id": "ioQnBpJoUoE",
     "title": "KYOUSUKE Destroys Tier 1 PROS in FACEIT! kyousuke POV with COMMs (Mirage)",
     "channel": "nebula",
@@ -62791,122 +62836,5 @@
     "team": null,
     "map": "ancient",
     "published": "2025-07-03"
-  },
-  {
-    "id": "k5LZH_5tv5o",
-    "title": "Calyx\u2019s Anubis B Flash Catches T\u2019s in B Main!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-07-03"
-  },
-  {
-    "id": "3IPjvEcDC28",
-    "title": "Fast Anubis A Nades to Rush Site!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-07-03"
-  },
-  {
-    "id": "zP0fPekKab4",
-    "title": "dem0n\u2019s Genius Nuke Upper Flash Turns Retakes EASY!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-07-03"
-  },
-  {
-    "id": "PP65d5D0eNs",
-    "title": "Boombl4\u2019s Genius Off-Angle on Dust 2 CT Side!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-07-03"
-  },
-  {
-    "id": "eOGFLC9ttww",
-    "title": "tnr1r\u2019s Dust 2 Long A HE Smoke Break Catches T\u2019s Off Guard!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-07-03"
-  },
-  {
-    "id": "ifc1chVOhGI",
-    "title": "SunPayus\u2019 Aggressive Dust 2 AWP Play Catches T\u2019s Off Guard!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-07-03"
-  },
-  {
-    "id": "Al1LvmxGzbE",
-    "title": "broky (24-6) SoloQ VOICE COMMS (Dust2) | FACEIT avg 3040 Elo | July 2, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "broky",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-07-02"
-  },
-  {
-    "id": "aOpIGyimLe4",
-    "title": "xKacpersky 29Kills SoloQ + sirah/Staehr/jabbi (Mirage) | FACEIT 3900 Elo\ud83d\udd25| Jun 26, 2025 #cs2 #pov",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-07-02"
-  },
-  {
-    "id": "URh38nUzMkY",
-    "title": "kyousuke (37-11) w/sh1nejezzz (mirage) | FACEIT 3300 Elo | July 1, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "kyousuke",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-07-02"
-  },
-  {
-    "id": "44jYeOM3JQs",
-    "title": "z4kr 28Kills 2.07rating 5EPL (nuke) | 5EPL | July 1, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-07-02"
-  },
-  {
-    "id": "4K-ii9WrPZQ",
-    "title": "sh1ro\u2019s Dust 2 Smoke Break That Catches CTs Off Guard!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-07-02"
-  },
-  {
-    "id": "GQMwNGC_STI",
-    "title": "How apEX Smokes B Site on Anubis From a Single Position!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "anubis",
-    "published": "2025-07-02"
-  },
-  {
-    "id": "HoCgoeK_0JE",
-    "title": "The Dust 2 Boost sh1ro Uses to Shut Down Short Pushes!",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "dust2",
-    "published": "2025-07-02"
   }
 ]
