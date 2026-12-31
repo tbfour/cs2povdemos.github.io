@@ -1,11 +1,119 @@
 [
   {
+    "id": "gSnTnKFAAwk",
+    "title": "\ud83d\udd25donk (22-16) 1.20 Rating | avg 3.8K ELO | Anubis POV | Dec 31, 2026",
+    "channel": "lim",
+    "player": "donk",
+    "team": null,
+    "map": "anubis",
+    "published": "2026-12-31"
+  },
+  {
+    "id": "Bt-YG4yvvNg",
+    "title": "\ud83d\udd25molodoy (25-9) 2.29 Rating | avg 3.3K ELO | Ancient POV | Dec 30, 2026",
+    "channel": "lim",
+    "player": "molodoy",
+    "team": null,
+    "map": "ancient",
+    "published": "2026-12-31"
+  },
+  {
+    "id": "1-AdH6MNTeU",
+    "title": "ETERNAL FIRE ANUBIS FAST B SMOKES IN CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "anubis",
+    "published": "2026-12-31"
+  },
+  {
+    "id": "wmyjHByj7Nc",
+    "title": "wildcard dust2 duo strategy for long a peek in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-31"
+  },
+  {
+    "id": "A1senIEpXEg",
+    "title": "wildcard mirage force buy ct setup to defend b site",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-31"
+  },
+  {
+    "id": "SBf4WDt0mZ8",
+    "title": "best dust2 awp angle to hold long a doors in CS2",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-31"
+  },
+  {
+    "id": "siUx86r3ZYI",
+    "title": "VINI MIRAGE APPS SMOKE PUSH PLAY",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-31"
+  },
+  {
+    "id": "y-fqN0uOMzI",
+    "title": "PRO cs2 anubis flash to contest canals",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "anubis",
+    "published": "2026-12-31"
+  },
+  {
+    "id": "fwrTzcg__bg",
+    "title": "cs2 mirage nades for mid to b split on pistol round",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-31"
+  },
+  {
+    "id": "0GbI0lExWV4",
+    "title": "\ud83d\udd25molodoy (28-9) 1.74 Rating | avg 3.4K ELO | Dust2 POV | Dec 30, 2026",
+    "channel": "lim",
+    "player": "molodoy",
+    "team": null,
+    "map": "dust2",
+    "published": "2026-12-30"
+  },
+  {
+    "id": "ZIUAnvJx7iY",
+    "title": "\ud83d\udd25molodoy (29-18) 1.54 Rating | avg 3.3K ELO | Mirage POV | Dec 30, 2026",
+    "channel": "lim",
+    "player": "molodoy",
+    "team": null,
+    "map": "mirage",
+    "published": "2026-12-30"
+  },
+  {
     "id": "UbJ4uj16Ln4",
     "title": "\ud83d\udd25donk (48-23) 1.44 Rating | avg 3.6K ELO | Dust2 POV | Dec 29, 2026",
     "channel": "lim",
     "player": "donk",
     "team": null,
     "map": "dust2",
+    "published": "2026-12-30"
+  },
+  {
+    "id": "NOlBTqPsHXc",
+    "title": "cs2 ancient he NADES for cave",
+    "channel": "utility",
+    "player": null,
+    "team": null,
+    "map": "ancient",
     "published": "2026-12-30"
   },
   {
@@ -62730,15 +62838,6 @@
     "published": "2025-07-09"
   },
   {
-    "id": "qJrCzRZSKaw",
-    "title": "jcobbb (27-13) vs m0NESY/b1t/fear (mirage) | FACEIT avg 3600 Elo | July 7, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "jcobbb",
-    "team": null,
-    "map": "mirage",
-    "published": "2025-07-09"
-  },
-  {
     "id": "iI8jV7Ya5zo",
     "title": "niko and m0NESY vs FURIA Trio in FACEIT! Voice On (Mirage)",
     "channel": "nebula",
@@ -62764,77 +62863,5 @@
     "team": null,
     "map": "ancient",
     "published": "2025-07-09"
-  },
-  {
-    "id": "21NmOc9srJc",
-    "title": "The BEST Moto Smoke from 2nd Mid on Inferno",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-07-09"
-  },
-  {
-    "id": "d57rq_vBxOo",
-    "title": "Brollan Ancient Cheetah Smoke to Push B",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-07-09"
-  },
-  {
-    "id": "UVQUVnK41gg",
-    "title": "Inferno Smoke to Help CTs take Banana Control in CS2",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "inferno",
-    "published": "2025-07-09"
-  },
-  {
-    "id": "nKYG9JNOdw0",
-    "title": "These Ancient A Smokes From heavygod Are UNSTOPPABLE",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "ancient",
-    "published": "2025-07-09"
-  },
-  {
-    "id": "JZPmjLs4dwM",
-    "title": "Icy\u2019s MIRAGE CT Smoke Is Perfect Every Time",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "mirage",
-    "published": "2025-07-09"
-  },
-  {
-    "id": "yP86jEl7lWM",
-    "title": "TeSeS (29-7) 5-stack (Dust2) | July 6, 2025 | CS2 POV/DEMO",
-    "channel": "lim",
-    "player": "teses",
-    "team": null,
-    "map": "dust2",
-    "published": "2025-07-08"
-  },
-  {
-    "id": "2Z4fDil6QNM",
-    "title": "Fastest Door Smoke on Nuke - Sjuush\u2019s Pro Lurk Setup",
-    "channel": "utility",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-07-08"
-  },
-  {
-    "id": "o7fot51FAYA",
-    "title": "How Navi\u2019s Nuke Tactic Outsmarted Vitality Completely",
-    "channel": "strategy",
-    "player": null,
-    "team": null,
-    "map": "nuke",
-    "published": "2025-07-08"
   }
 ]
